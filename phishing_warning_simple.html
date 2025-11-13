@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Error - Security Training</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Courier New', monospace;
+            background: linear-gradient(135deg, #8B0000 0%, #DC143C 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background: #1a1a1a;
+            border: 4px solid #FF0000;
+            border-radius: 10px;
+            padding: 60px 40px;
+            max-width: 700px;
+            width: 100%;
+            box-shadow: 0 0 50px rgba(255, 0, 0, 0.8);
+            text-align: center;
+        }
+
+        .error-icon {
+            font-size: 80px;
+            margin-bottom: 30px;
+            animation: pulse 1s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        h1 {
+            color: #FF0000;
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-shadow: 0 0 10px rgba(255, 0, 0, 0.8);
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            0%, 49%, 100% { opacity: 1; }
+            50%, 99% { opacity: 0.3; }
+        }
+
+        .error-code {
+            color: #FFD700;
+            font-size: 24px;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+
+        .warning-box {
+            background: rgba(255, 0, 0, 0.2);
+            border: 2px solid #FF0000;
+            border-radius: 5px;
+            padding: 30px;
+            margin: 30px 0;
+        }
+
+        .warning-box p {
+            color: #FFFFFF;
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .hacked-message {
+            color: #FF6347;
+            font-size: 32px;
+            font-weight: bold;
+            margin: 30px 0;
+            text-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+        }
+
+        .account-info {
+            background: rgba(255, 69, 0, 0.3);
+            border: 2px solid #FF4500;
+            border-radius: 5px;
+            padding: 25px;
+            margin: 30px 0;
+        }
+
+        .account-info h2 {
+            color: #FF6347;
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+
+        .account-info p {
+            color: #FFFFFF;
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        .account-number {
+            color: #FFD700;
+            font-size: 20px;
+            font-weight: bold;
+            font-family: monospace;
+            letter-spacing: 2px;
+        }
+
+        .action-buttons {
+            margin-top: 30px;
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .btn-report {
+            background: #FFD700;
+            color: #000;
+        }
+
+        .btn-report:hover {
+            background: #FFA500;
+            transform: scale(1.05);
+        }
+
+        .btn-close {
+            background: #666;
+            color: #FFF;
+        }
+
+        .btn-close:hover {
+            background: #888;
+            transform: scale(1.05);
+        }
+
+        .timestamp {
+            color: #888;
+            font-size: 14px;
+            margin-top: 20px;
+        }
+
+        .dos-text {
+            text-align: left;
+            margin-top: 30px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.5);
+            border: 1px solid #666;
+            max-height: 200px;
+            overflow-y: auto;
+            font-size: 12px;
+            color: #00FF00;
+            line-height: 1.4;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 36px;
+            }
+
+            .hacked-message {
+                font-size: 24px;
+            }
+
+            .action-buttons {
+                flex-direction: column;
+            }
+
+            button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Error Icon -->
+        <div class="error-icon">⚠️</div>
+
+        <!-- Main Error Message -->
+        <h1>SYSTEM ERROR</h1>
+        <div class="error-code">ERROR CODE: SECURITY_BREACH_001</div>
+
+        <!-- Warning Box -->
+        <div class="warning-box">
+            <div class="hacked-message">🚨 YOU'VE BEEN HACKED! 🚨</div>
+            <p>You clicked on a suspicious link.</p>
+            <p>Your account has been compromised.</p>
+        </div>
+
+        <!-- Account Information -->
+        <div class="account-info">
+            <h2>⚠️ ACCOUNT COMPROMISED</h2>
+            <p><strong>Organization:</strong> Organic AI</p>
+            <p><strong>Account Type:</strong> FNB Gold Business Account</p>
+            <p><strong>Account Number:</strong></p>
+            <p class="account-number">**** **** **** ****</p>
+            <p style="margin-top: 20px; color: #FF6347;"><strong>Status: RETRIEVED BY BOSCHTECH</strong></p>
+            <p style="margin-top: 15px; font-size: 16px;">All funds and account data have been accessed.</p>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="action-buttons">
+            <button class="btn-report" onclick="reportThis()">✓ I Understand - Report This</button>
+            <button class="btn-close" onclick="closeWindow()">✗ Close Page</button>
+        </div>
+
+        <!-- Timestamp -->
+        <div class="timestamp">
+            This incident was triggered at: <span id="timestamp"></span><br>
+            Security Incident Report: Organic AI
+        </div>
+
+        <!-- DOS-style output -->
+        <div class="dos-text" id="dosOutput"></div>
+    </div>
+
+    <script>
+        // Set timestamp
+        document.getElementById('timestamp').textContent = new Date().toLocaleString();
+
+        // Simulate DOS output
+        function generateDOSOutput() {
+            const messages = [
+                "C:\\> SECURITY_ALERT.exe",
+                "Scanning account access...",
+                "Detected unauthorized login!",
+                "Organization: Organic AI",
+                "Account: FNB Gold Business Account",
+                "Status: COMPROMISED",
+                "Retrieved by: BoschTech",
+                "Action: User clicked phishing link",
+                "All account data accessed",
+                "Displaying security warning...",
+                "C:\\> _"
+            ];
+
+            let output = '';
+            messages.forEach((msg, index) => {
+                setTimeout(() => {
+                    output += msg + '\n';
+                    document.getElementById('dosOutput').textContent = output;
+                    document.getElementById('dosOutput').scrollTop = document.getElementById('dosOutput').scrollHeight;
+                }, index * 100);
+            });
+        }
+
+        generateDOSOutput();
+
+        // Report button functionality
+        function reportThis() {
+            alert('✓ Incident Reported!\n\nYou have clicked on a phishing link.\n\nPlease check your email for the security training document.\n\nThank you for your attention to this matter.');
+            
+            // Log the report
+            console.log('User reported phishing attempt at:', new Date().toLocaleString());
+        }
+
+        // Close window functionality
+        function closeWindow() {
+            alert('Please close this tab manually and check your email for security training information.');
+            window.close();
+            // If window.close() doesn't work (most modern browsers prevent this)
+            if (!window.closed) {
+                alert('Please close this tab and check your email.');
+            }
+        }
+
+        // Keyboard shortcut
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeWindow();
+            }
+        });
+    </script>
+</body>
+</html>
